@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+        xmlns='http://www.ehcache.org/v3'>
+  
+  <cache alias="userCache">
+    <key-type>java.lang.Integer</key-type>
+    <value-type>com.enterprise.staff.model.Staff</value-type>
+    <expiry>
+      <ttl unit="minutes">10</ttl>
+    </expiry>
+    <resources>
+      <heap unit="entries">1000</heap>
+    </resources>
+  </cache>
+</config>

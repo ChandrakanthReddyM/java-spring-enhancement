@@ -3,8 +3,8 @@ package com.enterprise.staff.model;
 public class Contact {
 	private String emailId;
 	private int countryCode;
-	private int mobileNumber;
-	public Contact(String emailId, int countryCode, int mobileNumber) {
+	private long mobileNumber;
+	public Contact(String emailId, int countryCode, long mobileNumber) {
 		super();
 		this.emailId = emailId;
 		this.countryCode = countryCode;
@@ -25,10 +25,10 @@ public class Contact {
 	public void setCountryCode(int countryCode) {
 		this.countryCode = countryCode;
 	}
-	public int getMobileNumber() {
+	public long getMobileNumber() {
 		return mobileNumber;
 	}
-	public void setMobileNumber(int mobileNumber) {
+	public void setMobileNumber(long mobileNumber) {
 		this.mobileNumber = mobileNumber;
 	}
 	@Override
